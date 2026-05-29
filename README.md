@@ -10,6 +10,7 @@
 > **HealthOps SaaS** é uma API backend desenvolvida em Java com Spring Boot para gestão clínica multi-tenant, permitindo que clínicas gerenciem pacientes, médicos, agendas e consultas em uma plataforma segura, escalável e preparada para evolução com mensageria, auditoria, IA e estoque hospitalar.
 
 ---
+Em desenvolvimento
 
 ## 📋 Índice ( O início )
 
