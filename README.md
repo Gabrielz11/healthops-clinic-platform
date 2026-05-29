@@ -11,7 +11,7 @@
 
 ---
 
-## 📋 Índice
+## 📋 Índice ( O início )
 
 - [Sobre o Projeto](#sobre-o-projeto)
 - [Funcionalidades](#funcionalidades)
@@ -301,7 +301,6 @@ Exemplos de casos de teste cobertos:
 Este projeto está licenciado sob a [MIT License](LICENSE).
 
 ---
-
 <p align="center">
   Desenvolvido como projeto de portfólio backend em Java · HealthOps SaaS
 </p>
