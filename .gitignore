@@ -1,0 +1,77 @@
+# HealthOps SaaS — .gitignore
+
+# PRD (documento interno, não versionado)
+PRD.md
+
+# ========================
+# Java / Maven
+# ========================
+target/
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+*.zip
+*.tar.gz
+*.rar
+
+# Maven wrapper
+.mvn/wrapper/maven-wrapper.jar
+
+# ========================
+# Spring Boot
+# ========================
+*.log
+logs/
+spring-boot-run.pid
+
+# ========================
+# IntelliJ IDEA
+# ========================
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# ========================
+# Eclipse / STS
+# ========================
+.eclipse/
+.settings/
+.classpath
+.project
+.springBeans
+.sts4-cache
+
+# ========================
+# VS Code
+# ========================
+.vscode/
+
+# ========================
+# Variáveis de ambiente
+# ========================
+.env
+.env.local
+.env.*.local
+application-local.properties
+application-local.yml
+
+# ========================
+# Docker
+# ========================
+docker-compose.override.yml
+
+# ========================
+# macOS
+# ========================
+.DS_Store
+
+# ========================
+# Windows
+# ========================
+Thumbs.db
+ehthumbs.db
+Desktop.ini
